@@ -211,3 +211,8 @@ The entire pipeline (both notebooks) can be executed within **6 hours 30 minutes
 *   Add test-time augmentation (TTA) ensemble.
 *   Export results as GeoJSON FeatureCollection for GIS integration.
 *   Integrate federated training loop for cross-region learning.
+
+
+
+# My Certificate
+https://zindi.world/zc/AjHgRod
